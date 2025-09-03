@@ -1,0 +1,7 @@
+C:\Users\UCLAB509\source\repos\Sem3 NRC3384\Sem3 NRC3384\bin\Debug\Sem3 NRC3384.exe.config
+C:\Users\UCLAB509\source\repos\Sem3 NRC3384\Sem3 NRC3384\bin\Debug\Sem3 NRC3384.exe
+C:\Users\UCLAB509\source\repos\Sem3 NRC3384\Sem3 NRC3384\bin\Debug\Sem3 NRC3384.pdb
+C:\Users\UCLAB509\source\repos\Sem3 NRC3384\Sem3 NRC3384\obj\Debug\Sem3 NRC3384.csproj.AssemblyReference.cache
+C:\Users\UCLAB509\source\repos\Sem3 NRC3384\Sem3 NRC3384\obj\Debug\Sem3 NRC3384.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB509\source\repos\Sem3 NRC3384\Sem3 NRC3384\obj\Debug\Sem3 NRC3384.exe
+C:\Users\UCLAB509\source\repos\Sem3 NRC3384\Sem3 NRC3384\obj\Debug\Sem3 NRC3384.pdb
